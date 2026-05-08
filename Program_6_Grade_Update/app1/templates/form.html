@@ -1,0 +1,9 @@
+<form method="post">
+{% csrf_token %}
+Name: <input type="text" name="name"><br>
+USN: <input type="text" name="usn"><br>
+Department: <input type="text" name="dept"><br>
+Grade: <input type="text" name="grade"><br>
+<button type="submit">Submit</button>
+</form>
+<a href="/update/">Update Grade</a>

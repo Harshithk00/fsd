@@ -1,0 +1,6 @@
+<h3>Students Placed in Amazon</h3>
+{% for s in students %}
+{{ s.usn }} - {{ s.name }} - {{ s.company }} <br>
+{% empty %}
+No students found
+{% endfor %}

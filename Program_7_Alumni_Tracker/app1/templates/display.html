@@ -1,0 +1,12 @@
+<h3>Search Alumni by Year</h3>
+<form method="post">
+{% csrf_token %}
+Enter Year: <input type="number" name="year">
+<button type="submit">Search</button>
+</form>
+<hr>
+{% if students %}
+{% for s in students %}
+{{ s.name }} - {{ s.usn }} - {{ s.year }} - {{ s.company }} <br>
+{% endfor %}
+{% endif %}

@@ -1,0 +1,6 @@
+<h3>Students with Grade O</h3>
+{% for s in students %}
+{{ s.name }} - {{ s.usn }} - {{ s.subject }} - {{ s.grade }} <br>
+{% empty %}
+No students found
+{% endfor %}

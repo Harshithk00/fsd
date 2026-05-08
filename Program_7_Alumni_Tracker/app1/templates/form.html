@@ -1,0 +1,9 @@
+<form method="post">
+{% csrf_token %}
+Name: <input type="text" name="name"><br>
+USN: <input type="text" name="usn"><br>
+Passing Year: <input type="number" name="year"><br>
+Company: <input type="text" name="company"><br>
+<button type="submit">Submit</button>
+</form>
+<a href="/search/">Search by Year</a>

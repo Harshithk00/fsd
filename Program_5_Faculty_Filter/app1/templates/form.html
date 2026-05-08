@@ -1,0 +1,9 @@
+<form method="post">
+{% csrf_token %}
+ID: <input type="text" name="fid"><br>
+Title: <input type="text" name="title"><br>
+Name: <input type="text" name="name"><br>
+Branch: <input type="text" name="branch"><br>
+<button type="submit">Submit</button>
+</form>
+<a href="/result/">Show CSE Professors</a>

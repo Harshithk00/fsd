@@ -1,0 +1,6 @@
+<h3>CSE Professors</h3>
+{% for f in fac %}
+{{ f.fid }} - {{ f.title }} - {{ f.name }} - {{ f.branch }} <br>
+{% empty %}
+No faculty found
+{% endfor %}

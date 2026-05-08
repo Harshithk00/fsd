@@ -1,0 +1,14 @@
+<h3>Update Student Grade</h3>
+<form method="post">
+{% csrf_token %}
+Name: <input type="text" name="name"><br>
+New Grade: <input type="text" name="new_grade"><br>
+<button type="submit">Update</button>
+</form>
+<hr>
+{% if students %}
+<h4>Updated Result</h4>
+{% for s in students %}
+{{ s.name }} - {{ s.usn }} - {{ s.dept }} - {{ s.grade }} <br>
+{% endfor %}
+{% endif %}
